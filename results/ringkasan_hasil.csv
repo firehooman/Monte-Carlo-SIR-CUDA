@@ -1,0 +1,10 @@
+Metrik,Nilai
+Jumlah replikasi utama,1000.0
+Jumlah agen per replikasi,10000.0
+Lama simulasi (hari),120.0
+Waktu serial rata-rata (detik),6.8516074581999415
+Waktu CUDA rata-rata (detik),0.40080933159997584
+Speedup,17.094430987545287
+Throughput serial (langkah-agen/detik),175141382.12396434
+Throughput CUDA (langkah-agen/detik),2993942269.7814064
+Fraksi tahap yang diparalelkan (perkiraan),0.9931241157271022

@@ -1,0 +1,4 @@
+Metrik,Rata-rata serial,Rata-rata CUDA,Selisih (galat baku),Pemeriksaan
+Agen pernah terinfeksi,9402.377,9403.777,0.9044183713719816,LULUS
+Puncak infeksi,3014.949,3014.602,0.10762954650803945,LULUS
+Hari puncak infeksi,42.622,42.797,1.542357302092094,LULUS

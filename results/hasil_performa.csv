@@ -1,0 +1,3 @@
+Implementasi,Rata-rata waktu (detik),Simpangan baku (detik)
+Serial CPU,6.8516074581999415,0.48290815827756556
+Paralel CUDA,0.40080933159997584,0.0021470581098506744
